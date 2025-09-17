@@ -99,10 +99,10 @@ By implementing EMS in ServiceNow, institutions benefit from a user-friendly, cu
 
 ## 👨‍💻 Author
 
-*Siddhardha Adey*  
-Final Year IT Student  
+*Siddani Mohith*  
+Final Year CSE Student  
 ServiceNow Certified Administrator & Developer
-[LinkedIn Profile](https://www.linkedin.com/in/siddhardha-adey-a16200276/) 
+[LinkedIn Profile](www.linkedin.com/in/mohithsiddani) 
 ---
 
 ## 🏷 Tags
